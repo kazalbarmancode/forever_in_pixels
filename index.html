@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forever in Pixels</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="app">
+    <header class="header">
+      <p class="eyebrow">A MOMENT, MADE OF LIGHT</p>
+      <h1>Forever <span>in Pixels</span></h1>
+      <p class="subtitle">
+        Watch your memories transform into a universe of glowing pixels.
+      </p>
+    </header>
+
+    <section class="stage">
+      <input
+        type="file"
+        id="imageInput"
+        accept="image/*"
+        hidden
+      />
+
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas
+          id="artCanvas"
+          aria-label="Animated pixel portrait"
+        ></canvas>
+
+        <div class="placeholder" id="placeholder">
+          <div class="upload-icon">♡</div>
+          <h2>Upload your photo</h2>
+          <p>Your photo will transform into flying pixels.</p>
+          <span class="upload-button">Choose a photo</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>30 seconds of magic. A memory that lasts forever.</p>
+    </footer>
+  </main>
+
+</body>
+</html>
