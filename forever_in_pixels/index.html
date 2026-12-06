@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forever in Pixels</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <input id="imageInput" type="file" accept="image/*" hidden />
+
+  <div class="canvas-wrap" id="canvasWrap">
+    <canvas
+      id="artCanvas"
+      width="900"
+      height="900"
+      aria-label="Animated pixel portrait"
+    ></canvas>
+
+    <div id="placeholder" class="placeholder">
+      <div class="camera">♡</div>
+      <h2>Click to upload your photo</h2>
+      <p>Your photo will transform into flying pixels.</p>
+    </div>
+  </div>
+
+  <div class="controls">
+    <label class="control">
+      <span>Pixel Density</span>
+      <input id="density" type="range" min="3" max="12" value="6" />
+    </label>
+
+    <label class="toggle">
+      <input id="glow" type="checkbox" checked />
+      <span>Glow Effect</span>
+    </label>
+  </div>
+
+</body>
+</html>
